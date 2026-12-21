@@ -1,0 +1,15 @@
+torch
+torchvision
+ultralytics
+transformers
+open3d
+opencv-python
+numpy
+matplotlib
+streamlit>=1.40
+pandas
+pillow
+plotly
+folium
+streamlit-folium
+fpdf2

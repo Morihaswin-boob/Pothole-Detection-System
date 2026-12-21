@@ -1,0 +1,5 @@
+pothole_id,run_id,timestamp,source_file,frame_idx,time_s,detection_source,confidence,bbox,latitude,longitude,measurement_basis,depression_found,measurement_confidence,width_px,length_px,width_cm,length_cm,area_cm2,depth_rel_p95,depth_cm_p95,volume_cm3,volume_litres,severity,priority_index
+P-20261218-124300-0101,20261218-124300,2026-12-18 12:43:57,img..jpg,0,0.0,manual,,"77,88,121,111",,,uncalibrated_relative,False,Low,22.0,44.0,,,,,,,,Not rated (no depression found),0.0
+P-20261218-124541-0101,20261218-124541,2026-12-18 12:45:42,img..jpg,0,0.0,manual,,"77,88,121,111",,,uncalibrated_relative,False,Low,22.0,44.0,,,,,,,,Not rated (no depression found),0.0
+P-20261218-144910-0101,20261218-144910,2026-12-18 14:49:31,img..jpg,0,0.0,manual,,"77,88,121,111",,,uncalibrated_relative,False,Low,22.0,44.0,,,,,,,,Not rated (no depression found),0.0
+P-20261218-145054-0101,20261218-145054,2026-12-18 14:51:08,img..jpg,0,0.0,manual,,"77,88,121,111",,,uncalibrated_relative,False,Low,22.0,44.0,,,,,,,,Not rated (no depression found),0.0
